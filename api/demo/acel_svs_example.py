@@ -7,7 +7,6 @@ from io import BytesIO
 
 
 EndPoint_China = "https://api.svsbusiness.com/engine/api/engine/2b_compose"
-EndPoint_US = "https://api-lora-us.svsbusiness.com/engine/api/engine/2b_compose"
 
 EndPoint = EndPoint_China
 
