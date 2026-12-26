@@ -5,7 +5,7 @@
 
 ### 1. Synthesis API
 
-- Request URL: `https://api-lora-us.svsbusiness.com/engine/api/engine/2b_compose`
+- Request URL: `https://api.svsbusiness.com/engine/api/engine/2b_compose`
 - Request Method: `POST`
 
 #### Request Parameters
@@ -107,7 +107,7 @@ Data format explanation:
 
 ### 2. Quota statistics
 
-- Request：`https://gateway-us.svsbusiness.com/bill/quota`
+- Request：`https://gateway.svsbusiness.com/bill/quota`
 - Request Method：`GET`
 
 #### Request Parameters
@@ -127,7 +127,7 @@ import requests
 if __name__ == '__main__':
     cooperator = "XXXXXXXXXX"
     ace_token = "XXXXXXXXXXXXXXXXXXXXXX"
-    ip = "gateway-us.svsbusiness.com"
+    ip = "gateway.svsbusiness.com"
     url = "https://{}/bill/quota/".format(ip)
     data_dict = {
         "cooperator": cooperator,

@@ -1,7 +1,6 @@
 import requests
 
 EndPoint_China = "gateway.svsbusiness.com"
-EndPoint_US = "gateway-us.svsbusiness.com"
 
 if __name__ == '__main__':
     cooperator = "xxxx"
